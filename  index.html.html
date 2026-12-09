@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Adab Digital – Cek Pesan Sebelum Dikirim</title>
+<meta name="claude:search" content="Situs alat bantu bermedia sosial yang santun berdasarkan nilai akhlak Islam. Isinya pemeriksa pesan sebelum dikirim, daftar periksa tabayyun untuk memverifikasi berita, contoh kalimat pengganti yang santun, serta ringkasan dalil dan aturan hukum. Tampilan sederhana berwarna biru langit.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f3f9fe;--surf:#fff;--ink:#16293b;--mut:#4c6378;--line:#cfe3f3;--sky:#2f8fd8;--sky-d:#1c6aa8;--sky-l:#dcedfb;--ok:#1d7a4a;--warn:#a86a00;--bad:#b3261e;--okb:#e2f4ea;--warnb:#fff1d6;--badb:#fde6e4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a26;--surf:#152635;--ink:#e6f0f8;--mut:#9db5c9;--line:#27425a;--sky:#5db3f2;--sky-d:#8ccbf7;--sky-l:#1b3a54;--ok:#6fd49b;--warn:#f0b85a;--bad:#ff9a92;--okb:#16372a;--warnb:#3b2f14;--badb:#401d1a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1a26;--surf:#152635;--ink:#e6f0f8;--mut:#9db5c9;--line:#27425a;--sky:#5db3f2;--sky-d:#8ccbf7;--sky-l:#1b3a54;--ok:#6fd49b;--warn:#f0b85a;--bad:#ff9a92;--okb:#16372a;--warnb:#3b2f14;--badb:#401d1a;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--sky-d)}
+.w{max-width:760px;margin:0 auto;padding:0 18px}
+header.top{background:var(--sky);color:#fff;padding:28px 0 22px}
+header.top h1{margin:0 0 6px;font-size:1.9rem;line-height:1.2}
+header.top p{margin:0;max-width:560px;color:#eaf5fd}
+nav{background:var(--surf);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav .w{display:flex;gap:4px;overflow-x:auto}
+nav a{padding:12px 12px;text-decoration:none;color:var(--ink);white-space:nowrap;font-size:.95rem;border-bottom:3px solid transparent}
+nav a:hover,nav a:focus-visible{border-bottom-color:var(--sky);outline:none}
+section{padding:34px 0 6px}
+h2{font-size:1.45rem;margin:0 0 6px;color:var(--sky-d)}
+h3{font-size:1.05rem;margin:18px 0 4px}
+.lead{color:var(--mut);margin:0 0 16px}
+.box{background:var(--surf);border:1px solid var(--line);border-radius:8px;padding:18px}
+textarea{width:100%;min-height:130px;font:inherit;padding:12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);resize:vertical}
+textarea:focus,button:focus-visible,input:focus-visible{outline:3px solid var(--sky);outline-offset:1px}
+button{font:inherit;cursor:pointer;border:0;border-radius:6px;padding:10px 18px;background:var(--sky);color:#fff;font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button.p{color:#0e1a26}}
+button:hover{background:var(--sky-d)}
+button.g{background:transparent;color:var(--sky-d);border:1px solid var(--line);padding:6px 12px;font-weight:500}
+button.g:hover{background:var(--sky-l)}
+.row{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap;align-items:center}
+.res{margin-top:14px;border-radius:6px;padding:14px 16px;display:none}
+.res.ok{background:var(--okb);color:var(--ok);display:block}.res.warn{background:var(--warnb);color:var(--warn);display:block}.res.bad{background:var(--badb);color:var(--bad);display:block}
+.res strong{display:block;font-size:1.1rem;margin-bottom:4px}
+.res ul{margin:8px 0 0;padding-left:20px;color:var(--ink)}
+.small{font-size:.88rem;color:var(--mut)}
+.chk label{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);cursor:pointer;align-items:flex-start}
+.chk label:last-child{border-bottom:0}
+.chk input{margin-top:6px;width:18px;height:18px;flex:none}
+.swap{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+.swap:last-child{border-bottom:0}
+.swap .a{color:var(--bad)}.swap .b{color:var(--ink)}
+.lbl{display:block;font-size:.8rem;color:var(--mut)}
+@media(max-width:600px){.swap{grid-template-columns:1fr}}
+.ayat{border-left:4px solid var(--sky);padding:4px 0 4px 14px;margin:14px 0}
+.ar{font-size:1.6rem;line-height:2.1;direction:rtl;text-align:right;font-family:"Noto Naskh Arabic","Amiri","Traditional Arabic",serif;margin:0}
+.ayat p{margin:2px 0}
+.ayat .ref{color:var(--mut);font-size:.9rem}
+details{border-bottom:1px solid var(--line);padding:10px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0 2px;color:var(--mut)}
+footer{margin-top:40px;padding:22px 0 30px;border-top:1px solid var(--line);color:var(--mut);font-size:.88rem}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+<h1>Adab Digital</h1>
+<p>Alat sederhana untuk berkomunikasi lebih santun di media sosial dan grup chat, berlandaskan nilai akhlak dalam Islam.</p>
+</div></header>
+<nav><div class="w">
+<a href="#cek">Cek pesan</a><a href="#tabayyun">Cek berita</a><a href="#ganti">Kalimat santun</a><a href="#dalil">Dalil &amp; aturan</a><a href="#latar">Tentang</a>
+</div></nav>
+
+<main class="w">
+
+<section id="cek">
+<h2>Cek pesan sebelum dikirim</h2>
+<p class="lead">Tempel komentar atau pesan yang mau kamu kirim. Teks diperiksa langsung di perangkatmu dan tidak dikirim ke mana pun.</p>
+<div class="box">
+<textarea id="msg" placeholder="Tulis atau tempel pesan di sini…" aria-label="Pesan yang akan diperiksa"></textarea>
+<div class="row"><button class="p" id="go">Periksa</button><button class="g" id="clr">Hapus</button></div>
+<div id="out" class="res" role="status" aria-live="polite"></div>
+<p class="small" style="margin-bottom:0">Pemeriksa ini hanya mengenali kata kunci umum, jadi tidak bisa menangkap sindiran atau konteks. Tetap andalkan pertimbanganmu sendiri.</p>
+</div>
+</section>
+
+<section id="tabayyun">
+<h2>Cek berita sebelum dibagikan (tabayyun)</h2>
+<p class="lead">Centang yang sudah kamu lakukan atau pastikan.</p>
+<div class="box chk" id="tb"></div>
+<div id="tbout" class="res" role="status" aria-live="polite"></div>
+</section>
+
+<section id="ganti">
+<h2>Ganti dengan kalimat yang lebih santun</h2>
+<p class="lead">Contoh pengganti untuk situasi yang sering terjadi. Sesuaikan dengan gayamu.</p>
+<div class="box" id="sw"></div>
+</section>
+
+<section id="dalil">
+<h2>Dalil dan aturan yang relevan</h2>
+<p class="lead">Landasan dalam Al-Qur'an, hadis, dan hukum yang berlaku di Indonesia.</p>
+
+<div class="ayat"><p class="ar" lang="ar">لَا يَسْخَرْ قَوْمٌ مِنْ قَوْمٍ عَسَىٰ أَنْ يَكُونُوا خَيْرًا مِنْهُمْ</p>
+<p>"Janganlah suatu kaum mengolok-olok kaum yang lain, karena boleh jadi mereka (yang diperolok-olokkan) lebih baik."</p>
+<p class="ref">QS. Al-Hujurat [49]: 11 — berlaku untuk candaan yang merendahkan di grup chat dan kolom komentar.</p></div>
+
+<div class="ayat"><p class="ar" lang="ar">وَلَا تَجَسَّسُوا وَلَا يَغْتَبْ بَعْضُكُمْ بَعْضًا</p>
+<p>"Janganlah mencari-cari kesalahan orang lain dan janganlah ada di antara kamu yang menggunjing sebagian yang lain."</p>
+<p class="ref">QS. Al-Hujurat [49]: 12 — termasuk menyebar tangkapan layar chat pribadi dan membicarakan aib orang.</p></div>
+
+<div class="ayat"><p class="ar" lang="ar">يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَقُولُوا قَوْلًا سَدِيدًا</p>
+<p>"Wahai orang-orang yang beriman, bertakwalah kepada Allah dan ucapkanlah perkataan yang benar."</p>
+<p class="ref">QS. Al-Ahzab [33]: 70 — dasar untuk memeriksa kebenaran informasi sebelum dibagikan.</p></div>
+
+<div class="ayat"><p class="ar" lang="ar">مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ</p>
+<p>"Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam."</p>
+<p class="ref">HR. Bukhari dan Muslim — jeda sebelum menekan tombol kirim.</p></div>
+
+<h3>Aturan di Indonesia</h3>
+<div class="box" style="padding:6px 18px">
+<details><summary>UU ITE (UU No. 1 Tahun 2024)</summary><p>Mengatur larangan menyebarkan informasi elektronik yang bermuatan penghinaan atau pencemaran nama baik, termasuk membuka data pribadi orang lain tanpa hak.</p></details>
+<details><summary>Fatwa MUI No. 24 Tahun 2017</summary><p>Pedoman bermuamalah di media sosial. Melarang ghibah, fitnah, namimah (adu domba), perundungan, dan penyebaran aib.</p></details>
+<details><summary>UUD 1945 Pasal 28J ayat (1)</summary><p>Setiap orang wajib menghormati hak asasi orang lain dalam kehidupan bermasyarakat.</p></details>
+</div>
+</section>
+
+<section id="latar">
+<h2>Tentang situs ini</h2>
+<p>Isi situs ini disusun dari karya ilmiah <em>Menurunnya Etika Mahasiswa dalam Berkomunikasi di Era Digital Berdasarkan Nilai-Nilai Akhlak dalam Islam</em> oleh Raisa Athira Rendra, Teknik Industri, Universitas Andalas (2026).</p>
+<div class="box" style="padding:6px 18px">
+<details open><summary>Bentuk perilaku yang disorot</summary><p>Kata kasar, mengolok-olok dan merundung, ghibah digital, menyebar tangkapan layar atau data pribadi tanpa izin, dan meneruskan informasi yang belum diverifikasi.</p></details>
+<details><summary>Penyebabnya</summary><p>Literasi etika digital yang rendah, lingkungan pertemanan yang menganggap ejekan sebagai keakraban, efek disinhibisi daring (merasa bebas karena tidak bertatap muka), emosi yang sulit dikendalikan, dan kurangnya penghayatan nilai agama.</p></details>
+<details><summary>Dampaknya</summary><p>Korban tertekan secara psikologis, pertemanan retak, nama baik tercemar, dan suasana ruang digital menjadi tidak sehat.</p></details>
+<details><summary>Upaya perbaikan</summary><p>Tabayyun sebelum berbagi, memakai bahasa yang lembut (qaulan karima, qaulan layyina, qaulan ma'rufa), menjaga privasi sesama, menjauhi ghibah dan prasangka buruk, serta melatih pengendalian diri sebelum mengunggah.</p></details>
+</div>
+</section>
+</main>
+
+<footer><div class="w">Dibuat sebagai pendamping karya ilmiah mata kuliah Pendidikan Agama Islam. Alat di sini bersifat pengingat, bukan fatwa atau nasihat hukum.</div></footer>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+/* ---------- Pemeriksa pesan ---------- */
+var rules=[
+{k:"Kata kasar",w:5,d:"Ucapan kasar melukai penerimanya meski dikirim lewat layar. Ingat: setiap kata dicatat (QS. Qaf: 18).",re:/\b(bodoh|goblok|tolol|bego|dungu|idiot|anjing|anjir|babi|bangsat|brengsek|kampret|sialan|bacot|setan|sampah|bajingan|asu)\b/},
+{k:"Ejekan atau julukan buruk",w:4,d:"QS. Al-Hujurat: 11 melarang mengolok-olok dan memberi julukan buruk.",re:/\b(si (gendut|hitam|jelek|cupu|kurus|pendek|item)|gendut|cupu|norak|kampungan|miskin banget|dekil|culun|jelek banget|alay)\b/},
+{k:"Berpotensi ghibah atau membuka aib",w:3,d:"QS. Al-Hujurat: 12 melarang menggunjing. Tanyakan: apakah orangnya rela jika tahu ini dibicarakan?",re:/\b(denger[- ]?denger|katanya (dia|si)|ternyata dia|aibnya|aib dia|gosip|jangan bilang[- ]?bilang|rahasia(nya)? dia|ketahuan)\b/},
+{k:"Data pribadi atau tangkapan layar",w:3,d:"Membagikan chat, foto, atau data pribadi tanpa izin melanggar privasi (tajassus) dan bisa berurusan dengan UU ITE.",re:/\b(screenshot|tangkapan layar|ss chat|ss[- ]?an|bocoran chat|no\.? ?(hp|wa)(nya)?|nomornya|alamatnya|alamat rumah)\b/},
+{k:"Prasangka atau tuduhan tanpa bukti",w:2,d:"Sebagian prasangka adalah dosa (QS. Al-Hujurat: 12). Pastikan ada bukti sebelum menuduh.",re:/\b(pasti (dia|si|mereka)|fix (dia|si)|yakin banget dia|jelas[- ]jelas dia|dasar (dia|si))\b/},
+{k:"Ajakan menyebar tanpa verifikasi",w:2,d:"Qaulan sadida: pastikan benar sebelum meneruskan. Periksa dulu lewat daftar tabayyun di atas.",re:/\b(sebarkan|share (ke|sebanyak)|forward|broadcast|viral(kan)?|teruskan|bagikan ke semua)\b/}
+];
+function norm(t){return t.toLowerCase().replace(/0/g,"o").replace(/1/g,"i").replace(/3/g,"e").replace(/4/g,"a").replace(/5/g,"s").replace(/@/g,"a").replace(/([a-z])\1{2,}/g,"$1$1")}
+function check(){
+ var raw=$("msg").value.trim(),o=$("out");
+ if(!raw){o.className="res warn";o.innerHTML="<strong>Belum ada teks</strong>Tulis atau tempel pesan dulu, lalu tekan Periksa.";return}
+ var t=norm(raw),score=0,found=[],extra=[];
+ rules.forEach(function(r){if(r.re.test(t)){score+=r.w;found.push(r)}});
+ var letters=raw.replace(/[^A-Za-z]/g,"");
+ var caps=letters.length>12&&(raw.replace(/[^A-Z]/g,"").length/letters.length)>.6;
+ if(caps){score+=1;extra.push("Banyak huruf kapital terbaca seperti membentak. Coba tulis dengan nada biasa.")}
+ if(/[!?]{3,}/.test(raw)){score+=1;extra.push("Tanda seru atau tanya berlebihan sering menandakan emosi sedang tinggi. Tarik napas dulu sebelum mengirim.")}
+ var cls,title,msg;
+ if(score>=4){cls="bad";title="Sebaiknya jangan dikirim dulu";msg="Ada hal yang berpotensi menyakiti orang lain. Tulis ulang, atau diamlah: \"berkata baik atau diam\"."}
+ else if(score>=1){cls="warn";title="Pikirkan sekali lagi";msg="Ada bagian yang perlu ditimbang sebelum dikirim."}
+ else{cls="ok";title="Tidak ada tanda masalah yang terdeteksi";msg="Tetap tanyakan pada dirimu: apakah ini benar, bermanfaat, dan tidak menyakiti?"}
+ var h="<strong>"+title+"</strong>"+msg;
+ if(found.length||extra.length){h+="<ul>";found.forEach(function(r){h+="<li><b>"+r.k+".</b> "+r.d+"</li>"});extra.forEach(function(e){h+="<li>"+e+"</li>"});h+="</ul>"}
+ o.className="res "+cls;o.innerHTML=h;
+}
+$("go").onclick=check;
+$("clr").onclick=function(){$("msg").value="";$("out").className="res";$("out").innerHTML="";$("msg").focus()};
+
+/* ---------- Tabayyun ---------- */
+var tq=["Saya tahu siapa sumber aslinya, bukan hanya \"katanya\".","Sumbernya terpercaya (media resmi, lembaga, atau pakar di bidangnya).","Sudah saya bandingkan dengan sumber lain.","Tanggal kejadiannya jelas dan informasinya masih berlaku.","Saya sudah membaca isi lengkapnya, bukan cuma judul.","Informasi ini tidak mempermalukan atau menuduh seseorang tanpa bukti.","Informasi ini bermanfaat bagi orang yang menerimanya."];
+var tb=$("tb");
+tq.forEach(function(q,i){var l=document.createElement("label");l.innerHTML='<input type="checkbox" data-i="'+i+'"><span>'+q+'</span>';tb.appendChild(l)});
+function tbUpdate(){
+ var n=tb.querySelectorAll("input:checked").length,o=$("tbout"),c,t,m;
+ if(n===0){o.className="res";o.innerHTML="";return}
+ if(n===tq.length){c="ok";t="Siap dibagikan";m="Semua poin terpenuhi. Silakan bagikan dengan niat yang baik."}
+ else if(n>=5){c="warn";t="Hampir siap";m="Lengkapi poin yang belum dicentang, terutama yang menyangkut kebenaran dan dampaknya bagi orang lain."}
+ else{c="bad";t="Tahan dulu";m="Informasi ini belum cukup jelas untuk disebarkan. Cari sumber aslinya atau lebih baik jangan dibagikan."}
+ o.className="res "+c;o.innerHTML="<strong>"+t+" ("+n+" dari "+tq.length+")</strong>"+m;
+}
+tb.addEventListener("change",tbUpdate);
+
+/* ---------- Kalimat pengganti ---------- */
+var sw=[
+["Kamu salah!","Maaf, sepertinya ada yang kurang pas di bagian ini. Boleh kita cek bersama?"],
+["Bodoh banget sih.","Aku kurang paham maksudmu. Bisa dijelaskan lagi?"],
+["Hasil kerjamu jelek.","Bagian ini sudah bagus. Bagian ini mungkin bisa diperbaiki, mau aku bantu?"],
+["Ini hoaks, jangan percaya!","Sumber info ini belum jelas menurutku. Ini yang aku temukan dari sumber resmi."],
+["Eh, kamu tahu nggak, dia itu ternyata…","Kayaknya kurang enak membicarakan orang yang tidak ada di sini."],
+["Ini aku screenshot chat-nya ya, biar semua tahu.","Aku tidak akan menyebarkan chat ini tanpa izinmu."],
+["Kamu emang selalu begitu.","Waktu kejadian tadi aku merasa kecewa. Bisa kita bicarakan?"],
+["Sorry, cuma bercanda.","Maaf kalau kata-kataku tadi menyakitimu. Pesannya sudah aku hapus."]
+];
+var s=$("sw");
+sw.forEach(function(p,i){
+ var d=document.createElement("div");d.className="swap";
+ d.innerHTML='<div class="a"><span class="lbl">Hindari</span>'+p[0]+'</div><div class="b"><span class="lbl">Coba</span>'+p[1]+'</div><button class="g" data-i="'+i+'">Salin</button>';
+ s.appendChild(d)});
+s.addEventListener("click",function(e){
+ var b=e.target.closest("button");if(!b)return;
+ var txt=sw[b.getAttribute("data-i")][1];
+ function done(){b.textContent="Tersalin";setTimeout(function(){b.textContent="Salin"},1500)}
+ try{navigator.clipboard.writeText(txt).then(done,fallback)}catch(x){fallback()}
+ function fallback(){try{var a=document.createElement("textarea");a.value=txt;document.body.appendChild(a);a.select();document.execCommand("copy");document.body.removeChild(a);done()}catch(y){b.textContent="Gagal"}}
+});
+})();
+</script>
+</body>
+</html>
